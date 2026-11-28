@@ -77,7 +77,7 @@ window.siteLocales.en = {
   projects_subtitle: "This section is a work in progress and will grow over time.",
   project_zero_fiascko_description: "ZeroFiascko is a lightweight, local-first project management tool I created to build my own project board instead of relying on an existing platform. It is designed around my workflow and my own project needs, with no setup, no account, no database, no cloud, and no external dependencies.",
   project_reverse_fiascko_description: "ReverseFiascko is a lightweight Unity Editor toolkit I created to make my games harder to reverse engineer. It analyzes project settings, applies recommended protection configurations, scans for potentially sensitive files, and validates builds to identify potential security issues. It keeps the process simple, with no external dependencies and no runtime overhead.",
-  project_clean_fiascko_description: "CleanFiascko is a collection of personal AI agent skills I created to bring my coding standards, development philosophy, and preferred workflows into AI-assisted development. It focuses on writing clean, readable, maintainable, and efficient code while keeping implementations simple, minimizing dependencies, and avoiding unnecessary complexity.",
+  project_clean_fiascko_description: "CleanFiascko is a collection of personal AI assistant skills I created to bring my coding standards, development philosophy, and preferred workflows into chat-based AI collaboration. It promotes clean, maintainable, and efficient code, simple implementations, security, and minimal dependencies while ensuring the developer retains full control over code, execution, and project decisions.",
   view_on_github: "View on GitHub",
 
   contact_title: "Contact",
