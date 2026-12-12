@@ -34,7 +34,7 @@ window.siteLocales.en = {
   about_game_picks: "My Game Picks",
   about_press: "My Press Coverage",
 
-  experience_title: "Professional Experience",
+  career_title: "Career",
   experience_web_developer: "Web Developer",
   experience_game_developer: "Game Developer",
   experience_graphic_designer: "Graphic Designer",
@@ -89,7 +89,6 @@ window.siteLocales.en = {
   footer_privacy: "Privacy Policy",
   footer_legal: "Legal Notice",
 
-  privacy_tagline: "Privacy Policy",
   privacy_title: "Privacy Policy",
   privacy_intro: "This website is a simple portfolio and showcase website for Fiascko. It presents my projects, games, skills, and external links.",
   privacy_personal_title: "Data Collection",
@@ -101,7 +100,6 @@ window.siteLocales.en = {
   privacy_contact_title: "Contact",
   privacy_contact_text: "Information you send by email is used to respond to your inquiries.",
 
-  legal_tagline: "Legal Notice",
   legal_title: "Legal Notice",
   legal_intro: "This page provides general legal information about the Fiascko website.",
   legal_content_title: "Copyright",

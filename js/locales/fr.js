@@ -34,7 +34,7 @@ window.siteLocales.fr = {
   about_game_picks: "Mes jeux préférés",
   about_press: "Ma couverture médiatique",
 
-  experience_title: "Expérience professionnelle",
+  career_title: "Carrière",
   experience_web_developer: "Développeur web",
   experience_game_developer: "Développeur de jeux vidéo",
   experience_graphic_designer: "Designer graphique",
@@ -89,7 +89,6 @@ window.siteLocales.fr = {
   footer_privacy: "Politique de confidentialité",
   footer_legal: "Mentions légales",
 
-  privacy_tagline: "Politique de confidentialité",
   privacy_title: "Politique de confidentialité",
   privacy_intro: "Ce site web est un simple site portfolio et vitrine pour Fiascko. Il présente mes projets, mes jeux, mes compétences et des liens externes.",
   privacy_personal_title: "Collecte de données",
@@ -101,7 +100,6 @@ window.siteLocales.fr = {
   privacy_contact_title: "Contact",
   privacy_contact_text: "Les renseignements transmis par courriel sont utilisés pour répondre à vos demandes.",
 
-  legal_tagline: "Mentions légales",
   legal_title: "Mentions légales",
   legal_intro: "Cette page présente les informations légales générales concernant le site web de Fiascko.",
   legal_content_title: "Droits d’auteur",
