@@ -1265,6 +1265,10 @@ h1.title-with-icon .title-icon {
   color: var(--color-text-muted);
 }
 
+.press-card > .btn + .btn {
+  margin-top: 10px;
+}
+
 .press-actions {
   max-width: var(--max-width);
   margin: 32px auto 0;
@@ -1350,6 +1354,10 @@ h1.title-with-icon .title-icon {
 
   .btn {
     width: auto;
+  }
+
+  .press-card > .btn + .btn {
+    margin-top: 0;
   }
 
   .section {
