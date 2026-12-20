@@ -64,6 +64,7 @@ window.siteLocales.fr = {
   skill_game_dev: "Développement de jeux",
   skill_clean_code: "Code propre",
   skill_code_maintainability: "Maintenabilité du code",
+  skill_technical_debt: "Dette technique",
   skill_qa: "QA et tests",
   skill_cybersecurity: "Cybersécurité",
   skill_api_development: "Développement d’API",

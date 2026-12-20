@@ -64,6 +64,7 @@ window.siteLocales.en = {
   skill_game_dev: "Game development",
   skill_clean_code: "Clean code",
   skill_code_maintainability: "Code maintainability",
+  skill_technical_debt: "Technical debt",
   skill_qa: "QA and testing",
   skill_cybersecurity: "Cybersecurity",
   skill_api_development: "API development",

@@ -64,6 +64,7 @@ window.siteLocales.es = {
   skill_game_dev: "Desarrollo de juegos",
   skill_clean_code: "Código limpio",
   skill_code_maintainability: "Mantenibilidad del código",
+  skill_technical_debt: "Deuda técnica",
   skill_qa: "QA y pruebas",
   skill_cybersecurity: "Ciberseguridad",
   skill_api_development: "Desarrollo de API",
